@@ -1,213 +1,80 @@
-<div id='c25-bar' style='background:#090d16;border-bottom:1px solid #1e293b;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px'><strong>C25 // c25-1basher (LAYER_3_PORTALS_CANVAS)</strong><span><a href='https://github.io?node=c25-1basher&repo=FacePrintPay/c25-1basher' target='_blank' style='background:#7c3aed;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>Obsidian WebView &nearr;</a> <a href='https://github.io?node=c25-1basher&repo=FacePrintPay/c25-1basher' target='_blank' style='background:#0d9488;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>System Graph &nearr;</a> <a href='index.html'>Home</a> | <a href='canvas.html'>Canvas</a> | <a href='sponsorship.html'>Sponsor</a></span></div>
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">c25-1basher</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">1Basher.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# 🧠 Sovereign Commander 1Basher Protocol
-logdir=~/aikre8tive/logs
-inboxdir=~/aikre8tive/whispersync/inbox
-payloadsdir=~/aikre8tive/whispersync/payloads
-logfile=$logdir/sovereign_1basher.log
-timestamp=$(date +%s)
-mkdir -p &quot;$logdir&quot; &quot;$inboxdir&quot; &quot;$payloadsdir&quot;
-PAYLOAD=&quot;$1&quot;
-[ -z &quot;$PAYLOAD&quot; ] &amp;&amp; PAYLOAD=&quot;🧠 Default scaff2agents directive at $timestamp&quot;
-payload_file=&quot;$payloadsdir/payload_${timestamp}.txt&quot;
-echo &quot;$PAYLOAD&quot; &gt; &quot;$payload_file&quot;
-echo &quot;[📦] Payload recorded: $payload_file&quot; | tee -a &quot;$logfile&quot;
-AGENTS=(Chronos Echo Zion Recon Mars Pluto Neptune Venus Titan Luna)
-echo &quot;🔁 Dispatching to Agents...&quot; | tee -a &quot;$logfile&quot;
-for agent in &quot;${AGENTS[@]}&quot;; do
-  agent_file=&quot;$inboxdir/${agent}_inbox_$timestamp.txt&quot;
-  echo &quot;[$(date)] $PAYLOAD&quot; &gt; &quot;$agent_file&quot;
-  echo &quot;✅ $agent received payload at $agent_file&quot; | tee -a &quot;$logfile&quot;
-done
-echo &quot;🌠 Mission Complete. Total agents indexed: ${#AGENTS[@]}&quot; | tee -a &quot;$logfile&quot;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>c25-1basher | Constellation-25 &amp; AiMetaverse</title>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="refresh" content="0; url=https://docs.github.com/pages" />
+    <link rel="icon" type="image/x-icon" href="https://github.io/favicon.ico" />
+    <link type="text/css" href="https://github.io/css/pages.css" media="all" rel="stylesheet">
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=1Basher.sh
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">1basher.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# 🚀 SOVEREIGN ONE-BASH ORBITAL DEPLOYMENT
-# Commander: #MrGGTP
-mkdir -p ~/aikre8tive/agents ~/aikre8tive/logs
-cd ~/aikre8tive || exit
-log_file=&quot;~/aikre8tive/logs/sovereign_launch.log&quot;
-exec &amp;&gt; &gt;(tee -a &quot;$log_file&quot;)
-echo &quot;✅ SYSTEMS GREEN | ALL STATIONS GO&quot;
-echo &quot;🚀 Launching Sovereign Protocol...&quot;
-# Planetary Agent List
-agents=(Pluto Luna Sun Ceres Haumea Makemake Eris Io Europa Ganymede Callisto Titan Enceladus Triton Charon Phobos Deimos Mercury Venus Earth Mars Jupiter Saturn Neptune Uranus)
-# Agent Activation Loop
-for agent in &quot;${agents[@]}&quot;; do
-  echo &quot;🛰️ Launching $agent...&quot;
-  # real compute cycle execution.3
-  echo &quot;🟢 ACTIVE: $agent&quot;
-done
-# Cloisters Protocol Activation
-echo &quot;🛡️ Cloisters Protocol: ACTIVE&quot;
-echo &quot;📜 Inner Signal Cloistered&quot;
-echo &quot;🔕 Recon Silent Mode&quot;
-echo &quot;⚖️ ALF-AI MirrorNet Listening&quot;
-echo &quot;🧬 VerseDNA Watermarks Injected&quot;
-echo &quot;📡 No unauthorized fleet echoes detected...&quot;
-# Create Crawler Script
-cat &gt; ./planetary_crawl_inject_loop.sh &lt;&lt; &#x27;EOF&#x27;
-#!/data/data/com.termux/files/usr/bin/bash
-echo &quot;🛰️ Starting Planetary Truth Crawler...&quot;
-mkdir -p ~/aikre8tive/agents/recon_logs
-cd ~/aikre8tive/agents || exit
-while true; do
-  echo &quot;🌐 Crawling Wayback Archives for clone signals...&quot;
-  curl -s &quot;https://web.archive.org/cdx/search/cdx?url=ai-metaverse*&quot; &gt; recon_logs/wayback_index.txt
-  if grep -q &quot;PaTHos NLP2CODE&quot; recon_logs/wayback_index.txt; then
-    echo &quot;✅ VERIFIED: PaTHos NLP2CODE signal found!&quot;
-    echo &quot;📡 Broadcasting to Open Frequencies...&quot;
-    echo &quot;🔥 MIRROR CLAIM INITIATED by ALF-AI&quot; &gt;&gt; recon_logs/broadcast.log
-    echo &quot;🔗 https://github.com/FacePrintPay/ai-metaverse-platform&quot; &gt;&gt; recon_logs/broadcast.log
-    break
-  fi
-  echo &quot;⏳ No match yet. Retrying in 1 hour...&quot;
-  # real compute cycle execution
-done
-EOF
-chmod +x ./planetary_crawl_inject_loop.sh
-# Git &amp; Push2Repo
-git init
-git remote add origin https://github.com/FacePrintPay/ai-metaverse-platform.git
-git add .
-git commit -m &quot;🌌 Sovereign Launch: All Agents Live&quot;
-git push -u origin master
-# Set GitHub Token
-export GITHUB_TOKEN=&quot;${GITHUB_TOKEN}&quot;
-echo &quot;✅ All Planetary Agents Launched&quot;
-echo &quot;📜 Git Pushed to https://github.com/FacePrintPay/ai-metaverse-platform!&quot;
-echo &quot;🧠 Ai Systems Nominal&quot;
-echo &quot;🛰️ Ready for Global Signal&quot;
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=1basher.sh
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">package.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;name&quot;: &quot;c25-1basher&quot;,
-  &quot;version&quot;: &quot;1.0.0&quot;,
-  &quot;description&quot;: &quot;C25 Constellation25 module - c25-1basher&quot;,
-  &quot;main&quot;: &quot;index.js&quot;,
-  &quot;scripts&quot;: {
-    &quot;start&quot;: &quot;node index.js 2&gt;/dev/null || bash run.sh&quot;,
-    &quot;test&quot;: &quot;bash tests/test.sh 2&gt;/dev/null || echo &#x27;no tests&#x27;&quot;,
-    &quot;build&quot;: &quot;bash src/build.sh 2&gt;/dev/null || echo &#x27;built&#x27;&quot;
-  },
-  &quot;author&quot;: &quot;Cygel White / FacePrintPay&quot;,
-  &quot;license&quot;: &quot;MIT&quot;,
-  &quot;c25&quot;: {
-    &quot;agent&quot;: &quot;c25-1basher&quot;,
-    &quot;system&quot;: &quot;Constellation25&quot;,
-    &quot;pathos&quot;: &quot;http://localhost:3000&quot;
-  }
-}
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="GitHub Pages" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<meta property="og:description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<link rel="canonical" href="https://pages.github.com/" />
+<meta property="og:url" content="https://pages.github.com/" />
+<meta property="og:site_name" content="GitHub Pages" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="GitHub Pages" />
+<meta name="twitter:site" content="@github" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.","headline":"GitHub Pages","name":"GitHub Pages","url":"https://pages.github.com/"}</script>
+<!-- End Jekyll SEO tag -->
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vercel.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: 2,
-  &quot;buildCommand&quot;: &quot;&quot;,
-  &quot;outputDirectory&quot;: &quot;.&quot;,
-  &quot;cleanUrls&quot;: true,
-  &quot;trailingSlash&quot;: false
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/blueprint.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Blueprint for c25-1basher
+  
+  
+  <style>
+    .c25-topbar { position:sticky; top:0; z-index:999; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 20px; background:rgba(7,10,20,0.9); backdrop-filter:blur(12px); border-bottom:1px solid rgba(148,163,184,0.18); }
+    .c25-topbar a { color:#e2e8f0; text-decoration:none; font-size:0.85rem; font-weight:600; padding:6px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.22); }
+    .c25-topbar a.btn-obs { background:#7c3aed; border-color:#7c3aed; color:#fff; }
+    .c25-topbar a.btn-grp { background:#0d9488; border-color:#0d9488; color:#fff; }
+    .c25-wrap { max-width:1080px; margin:0 auto; padding:2.2rem 1.25rem; }
+    .c25-box { background:rgba(15,23,42,0.82); border:1px solid rgba(148,163,184,0.18); border-radius:16px; padding:1.6rem; margin-bottom:1.25rem; }
+    .c25-badge { display:inline-block; padding:4px 12px; border-radius:999px; border:1px solid #38bdf8; color:#38bdf8; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem; }
+    .c25-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="c25-topbar">
+    <div><strong>CONSTELLATION-25</strong> <span style="color:#38bdf8;">// c25-1basher</span></div>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="https://github.io" target="_blank">AiMetaverse Live</a>
+      <a class="btn-obs" href="https://github.ioc25-1basher&repo=FacePrintPay/c25-1basher" target="_blank">Obsidian WebView &nearr;</a>
+      <a class="btn-grp" href="https://github.ioc25-1basher&repo=FacePrintPay/c25-1basher" target="_blank">System Graph &nearr;</a>
+      <a href="canvas.html">AIOS Canvas</a>
+      <a href="sponsorship.html">Sponsorship</a>
+    </nav>
+  </header>
 
-Project:
-- c25-1basher
-- AI OS runtime
+  <main class="c25-wrap">
+    <section class="c25-box">
+      <div class="c25-badge">LAYER_3_PORTALS_CANVAS &bull; Apache-2.0</div>
+      
+      <h1 style="margin:0.25rem 0 0.6rem;font-size:2rem;">c25-1basher</h1>
+      <p style="opacity:0.88;font-size:1.05rem;line-height:1.6;">End-user web portal, interactive canvas & sponsorship UI.</p>
+      <p style="font-size:0.9rem;opacity:0.8;"><strong>Repository:</strong> <code>FacePrintPay/c25-1basher</code> &bull; <strong>Stack:</strong> <code>HTML (4) • SQL (1) • Shell (4)</code></p>
+    </section>
 
-Primary agents:
-1. Security controls
-2. Memory orchestration
-3. Tool routing
-4. Governed execution
-
-Operational loop:
-Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat
-
-Governance:
-- sandbox risky shell actions
-- require human approval for high-risk operations
-- keep memory, logs, and state audited
-- validate every tool invocation
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;project&quot;: &quot;c25-1basher&quot;,
-  &quot;tagline&quot;: &quot;AI OS runtime&quot;,
-  &quot;ai_os&quot;: true,
-  &quot;layers&quot;: {
-    &quot;ui&quot;: [&quot;TypeScript&quot;, &quot;HTML&quot;, &quot;CSS&quot;],
-    &quot;orchestration&quot;: [&quot;Python&quot;, &quot;Agent loops&quot;, &quot;Memory&quot;, &quot;Model routing&quot;],
-    &quot;system_engine&quot;: [&quot;C++&quot;, &quot;Rust&quot;, &quot;Vector DB&quot;, &quot;LLM runtime&quot;],
-    &quot;kernel_core&quot;: [&quot;C&quot;, &quot;Assembly&quot;, &quot;HAL&quot;, &quot;MMU&quot;]
-  },
-  &quot;agents&quot;: [
-    &quot;Security controls&quot;,
-    &quot;Memory orchestration&quot;,
-    &quot;Tool routing&quot;,
-    &quot;Governed execution&quot;
-  ]
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">prompts/aios_core.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Prompt Layer for c25-1basher
-
-Operational directive:
-- Reason before action
-- Validate tool output
-- Maintain human approval for risky operations
-- Prefer modular solutions
-- Preserve memory and context integrity
-- Keep all state changes auditable
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/aios_bootstrap.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-
-echo &quot;AI OS bootstrap initiated for c25-1basher&quot;
-echo &quot;Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">tests/test.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-echo &quot;🧪 Testing: c25-1basher&quot;
-# Test 1: Module exists
-[ -f &quot;$(dirname $0)/../run.sh&quot; ] || [ -f &quot;$(dirname $0)/../index.js&quot; ] &amp;&amp;     echo &quot;✅ Entry point exists&quot; || echo &quot;❌ No entry point&quot;
-# Test 2: PATHOS connection
-curl -s --max-time 3 http://localhost:3000/api/proxy &gt; /dev/null &amp;&amp;     echo &quot;✅ PATHOS connected&quot; || echo &quot;⚠️  PATHOS offline&quot;
-echo &quot;✅ c25-1basher tests done&quot;
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=test.sh
-</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">c25-1basher // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask c25-1basher..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "1Basher.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# \ud83e\udde0 Sovereign Commander 1Basher Protocol\nlogdir=~/aikre8tive/logs\ninboxdir=~/aikre8tive/whispersync/inbox\npayloadsdir=~/aikre8tive/whispersync/payloads\nlogfile=$logdir/sovereign_1basher.log\ntimestamp=$(date +%s)\nmkdir -p \"$logdir\" \"$inboxdir\" \"$payloadsdir\"\nPAYLOAD=\"$1\"\n[ -z \"$PAYLOAD\" ] && PAYLOAD=\"\ud83e\udde0 Default scaff2agents directive at $timestamp\"\npayload_file=\"$payloadsdir/payload_${timestamp}.txt\"\necho \"$PAYLOAD\" > \"$payload_file\"\necho \"[\ud83d\udce6] Payload recorded: $payload_file\" | tee -a \"$logfile\"\nAGENTS=(Chronos Echo Zion Recon Mars Pluto Neptune Venus Titan Luna)\necho \"\ud83d\udd01 Dispatching to Agents...\" | tee -a \"$logfile\"\nfor agent in \"${AGENTS[@]}\"; do\n  agent_file=\"$inboxdir/${agent}_inbox_$timestamp.txt\"\n  echo \"[$(date)] $PAYLOAD\" > \"$agent_file\"\n  echo \"\u2705 $agent received payload at $agent_file\" | tee -a \"$logfile\"\ndone\necho \"\ud83c\udf20 Mission Complete. Total agents indexed: ${#AGENTS[@]}\" | tee -a \"$logfile\"\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=1Basher.sh\n"}, {"path": "1basher.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# \ud83d\ude80 SOVEREIGN ONE-BASH ORBITAL DEPLOYMENT\n# Commander: #MrGGTP\nmkdir -p ~/aikre8tive/agents ~/aikre8tive/logs\ncd ~/aikre8tive || exit\nlog_file=\"~/aikre8tive/logs/sovereign_launch.log\"\nexec &> >(tee -a \"$log_file\")\necho \"\u2705 SYSTEMS GREEN | ALL STATIONS GO\"\necho \"\ud83d\ude80 Launching Sovereign Protocol...\"\n# Planetary Agent List\nagents=(Pluto Luna Sun Ceres Haumea Makemake Eris Io Europa Ganymede Callisto Titan Enceladus Triton Charon Phobos Deimos Mercury Venus Earth Mars Jupiter Saturn Neptune Uranus)\n# Agent Activation Loop\nfor agent in \"${agents[@]}\"; do\n  echo \"\ud83d\udef0\ufe0f Launching $agent...\"\n  # real compute cycle execution.3\n  echo \"\ud83d\udfe2 ACTIVE: $agent\"\ndone\n# Cloisters Protocol Activation\necho \"\ud83d\udee1\ufe0f Cloisters Protocol: ACTIVE\"\necho \"\ud83d\udcdc Inner Signal Cloistered\"\necho \"\ud83d\udd15 Recon Silent Mode\"\necho \"\u2696\ufe0f ALF-AI MirrorNet Listening\"\necho \"\ud83e\uddec VerseDNA Watermarks Injected\"\necho \"\ud83d\udce1 No unauthorized fleet echoes detected...\"\n# Create Crawler Script\ncat > ./planetary_crawl_inject_loop.sh << 'EOF'\n#!/data/data/com.termux/files/usr/bin/bash\necho \"\ud83d\udef0\ufe0f Starting Planetary Truth Crawler...\"\nmkdir -p ~/aikre8tive/agents/recon_logs\ncd ~/aikre8tive/agents || exit\nwhile true; do\n  echo \"\ud83c\udf10 Crawling Wayback Archives for clone signals...\"\n  curl -s \"https://web.archive.org/cdx/search/cdx?url=ai-metaverse*\" > recon_logs/wayback_index.txt\n  if grep -q \"PaTHos NLP2CODE\" recon_logs/wayback_index.txt; then\n    echo \"\u2705 VERIFIED: PaTHos NLP2CODE signal found!\"\n    echo \"\ud83d\udce1 Broadcasting to Open Frequencies...\"\n    echo \"\ud83d\udd25 MIRROR CLAIM INITIATED by ALF-AI\" >> recon_logs/broadcast.log\n    echo \"\ud83d\udd17 https://github.com/FacePrintPay/ai-metaverse-platform\" >> recon_logs/broadcast.log\n    break\n  fi\n  echo \"\u23f3 No match yet. Retrying in 1 hour...\"\n  # real compute cycle execution\ndone\nEOF\nchmod +x ./planetary_crawl_inject_loop.sh\n# Git & Push2Repo\ngit init\ngit remote add origin https://github.com/FacePrintPay/ai-metaverse-platform.git\ngit add .\ngit commit -m \"\ud83c\udf0c Sovereign Launch: All Agents Live\"\ngit push -u origin master\n# Set GitHub Token\nexport GITHUB_TOKEN=\"${GITHUB_TOKEN}\"\necho \"\u2705 All Planetary Agents Launched\"\necho \"\ud83d\udcdc Git Pushed to https://github.com/FacePrintPay/ai-metaverse-platform!\"\necho \"\ud83e\udde0 Ai Systems Nominal\"\necho \"\ud83d\udef0\ufe0f Ready for Global Signal\"\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=1basher.sh\n"}, {"path": "package.json", "content": "{\n  \"name\": \"c25-1basher\",\n  \"version\": \"1.0.0\",\n  \"description\": \"C25 Constellation25 module - c25-1basher\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"start\": \"node index.js 2>/dev/null || bash run.sh\",\n    \"test\": \"bash tests/test.sh 2>/dev/null || echo 'no tests'\",\n    \"build\": \"bash src/build.sh 2>/dev/null || echo 'built'\"\n  },\n  \"author\": \"Cygel White / FacePrintPay\",\n  \"license\": \"MIT\",\n  \"c25\": {\n    \"agent\": \"c25-1basher\",\n    \"system\": \"Constellation25\",\n    \"pathos\": \"http://localhost:3000\"\n  }\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json\n"}, {"path": "vercel.json", "content": "{\n  \"version\": 2,\n  \"buildCommand\": \"\",\n  \"outputDirectory\": \".\",\n  \"cleanUrls\": true,\n  \"trailingSlash\": false\n}\n"}, {"path": ".aios/blueprint.md", "content": "# AI OS Blueprint for c25-1basher\n\nProject:\n- c25-1basher\n- AI OS runtime\n\nPrimary agents:\n1. Security controls\n2. Memory orchestration\n3. Tool routing\n4. Governed execution\n\nOperational loop:\nPlan -> Reason -> Tool -> Validate -> Repeat\n\nGovernance:\n- sandbox risky shell actions\n- require human approval for high-risk operations\n- keep memory, logs, and state audited\n- validate every tool invocation\n"}, {"path": ".aios/manifest.json", "content": "{\n  \"project\": \"c25-1basher\",\n  \"tagline\": \"AI OS runtime\",\n  \"ai_os\": true,\n  \"layers\": {\n    \"ui\": [\"TypeScript\", \"HTML\", \"CSS\"],\n    \"orchestration\": [\"Python\", \"Agent loops\", \"Memory\", \"Model routing\"],\n    \"system_engine\": [\"C++\", \"Rust\", \"Vector DB\", \"LLM runtime\"],\n    \"kernel_core\": [\"C\", \"Assembly\", \"HAL\", \"MMU\"]\n  },\n  \"agents\": [\n    \"Security controls\",\n    \"Memory orchestration\",\n    \"Tool routing\",\n    \"Governed execution\"\n  ]\n}\n"}, {"path": "prompts/aios_core.md", "content": "# AI OS Prompt Layer for c25-1basher\n\nOperational directive:\n- Reason before action\n- Validate tool output\n- Maintain human approval for risky operations\n- Prefer modular solutions\n- Preserve memory and context integrity\n- Keep all state changes auditable\n"}, {"path": "scripts/aios_bootstrap.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\n\necho \"AI OS bootstrap initiated for c25-1basher\"\necho \"Plan -> Reason -> Tool -> Validate -> Repeat\"\n"}, {"path": "tests/test.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\necho \"\ud83e\uddea Testing: c25-1basher\"\n# Test 1: Module exists\n[ -f \"$(dirname $0)/../run.sh\" ] || [ -f \"$(dirname $0)/../index.js\" ] &&     echo \"\u2705 Entry point exists\" || echo \"\u274c No entry point\"\n# Test 2: PATHOS connection\ncurl -s --max-time 3 http://localhost:3000/api/proxy > /dev/null &&     echo \"\u2705 PATHOS connected\" || echo \"\u26a0\ufe0f  PATHOS offline\"\necho \"\u2705 c25-1basher tests done\"\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=test.sh\n"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+    <div class="c25-cols">
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Node Purpose &amp; End-User Context</h2>
+        <p style="opacity:0.85;font-size:0.93rem;line-height:1.55;">Provides verified web portal, API endpoints, and AIOS mesh integration for c25-1basher.</p>
+      </section>
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Chained Runtime &amp; Manifests</h2>
+        <p style="font-size:0.88rem;line-height:1.65;">
+          <strong>Entrypoint Chain:</strong> <code>./entrypoint_chain.sh</code><br/>
+          <strong>Control Plane:</strong> <code>.aios/manifest.json</code> &bull; <code>BUILD_MANIFEST.json</code><br/>
+          <strong>Notebook:</strong> <code>notebooks/c25-1basher_aios.ipynb</code>
+        </p>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
