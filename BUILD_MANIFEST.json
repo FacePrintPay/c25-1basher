@@ -1,0 +1,11 @@
+{
+  "node": "c25-1basher",
+  "repo": "FacePrintPay/c25-1basher",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/c25-1basher_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 22,
+  "ts": "2026-12-16T12:58:17Z"
+}
