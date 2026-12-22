@@ -1,0 +1,22 @@
+{
+  "repo": "FacePrintPay/c25-1basher",
+  "stack": [
+    ".sh(6)",
+    ".html(6)",
+    ".json(5)",
+    ".md(3)"
+  ],
+  "what_it_does": "C25 Confirmed Script",
+  "file_count": 34,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-1basher/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/c25-1basher/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/constellation25/d40f4_sovereign_recovery/corpus/corpus/c25-1basher/README.md"
+  ],
+  "synced_at": "2026-12-21T21:16:39.225096"
+}
